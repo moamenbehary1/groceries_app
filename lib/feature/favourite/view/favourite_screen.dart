@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:groceries_app/feature/auth_screen/widget/button_widget.dart';
 import 'package:groceries_app/feature/favourite/model/favourite_item.dart';
+import 'package:groceries_app/feature/favourite/widget/faild_dilog.dart';
 import 'package:groceries_app/feature/favourite/widget/favourite_item_tile.dart';
-
 class FavouriteScreen extends StatelessWidget {
   FavouriteScreen({super.key});
 
@@ -61,11 +61,7 @@ class FavouriteScreen extends StatelessWidget {
                 ),
               ),
             ),
-            Divider(
-              color: Color(0xffE2E2E2),
-              height: 1,
-              thickness: 1,
-            ),
+            Divider(color: Color(0xffE2E2E2), height: 1, thickness: 1),
             Expanded(
               child: ListView.separated(
                 padding: EdgeInsets.zero,
@@ -83,8 +79,22 @@ class FavouriteScreen extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: EdgeInsets.only(left: 25, right: 25, top: 12, bottom: 100),
-              child: ButtonWidget(text: "Add All To Cart"),
+              padding: EdgeInsets.only(
+                left: 25,
+                right: 25,
+                top: 12,
+                bottom: 100,
+              ),
+              child: ButtonWidget(
+                ontap: () {
+                  showDialog(
+                    context: context,
+                    barrierDismissible: true,
+                    builder: (context) => OrderFailedDialog(),
+                  );
+                },
+                text: "Add All To Cart",
+              ),
             ),
           ],
         ),
