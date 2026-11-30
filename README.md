@@ -26,6 +26,13 @@ In** and **Sign Up**.
 ![alt text](image-8.png)
 - PROFILE SCREEN
 ![alt text](image-9.png)
+- chackout screen
+![alt text](image-10.png)
+- succes screen
+![alt text](image-11.png)
+- faildaddtocart dilog
+![alt text](image-13.png)
+
 **Screen elements:** - Username input field. - Email input field. -
 Password input field with a visibility control. - Terms of Service and
 Privacy Policy notice with a checkbox. - **Sign Up** button. -
