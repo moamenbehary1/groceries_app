@@ -6,6 +6,10 @@ In** and **Sign Up**.
 
 ## 📱 App Screens
 
+- SPLASH
+![alt text](image-14.png)
+- ONBOARDING
+![alt text](image-15.png)
 - LOGIN
 ![alt text](image.png)
 - SIGNUP
