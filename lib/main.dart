@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:groceries_app/feature/auth_screen/view/login_screen.dart';
+import 'package:groceries_app/feature/splashscreen/view/splash_screen.dart';
 void main() {
   runApp(MainScreen());
 }
@@ -19,7 +19,7 @@ class MainScreen extends StatelessWidget {
         right: false,
         bottom: false,
         maintainBottomViewPadding : false,
-        child: LoginScreen(),
+        child: SplashScreen(),
       ),
     );
   }

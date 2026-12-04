@@ -4,6 +4,7 @@ import 'package:groceries_app/feature/home/view/custom/banner.dart';
 import 'package:groceries_app/feature/home/view/custom/gro_sec.dart';
 import 'package:groceries_app/feature/home/view/custom/header.dart';
 import 'package:groceries_app/feature/home/view/custom/product.dart';
+import 'package:groceries_app/feature/home/widget/carousel_slider_dots.dart';
 class HomeScreen extends StatelessWidget {
   HomeScreen({super.key});
 
@@ -42,7 +43,10 @@ class HomeScreen extends StatelessWidget {
             children: [
               const HomeHeader(),
               const SizedBox(height: 20),
-              const HomeBanner(),
+              Padding(
+                padding: const EdgeInsets.only(right: 22.0),
+                child: const CarouselSliderDots(),
+              ),
               const SizedBox(height: 30),
               ProductSection(
                 title: "Exclusive Offer",
